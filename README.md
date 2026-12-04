@@ -26,9 +26,12 @@ Create a Django web application to manage book details. The application should a
 
 <img width="1920" height="1080" alt="Screenshot (54)" src="https://github.com/user-attachments/assets/d01878d8-28c2-4340-bd27-c6ef9865e285" />
 
-<img width="1920" height="1080" alt="Screenshot (52)" src="https://github.com/user-attachments/assets/c037cde2-848e-4ecf-9af0-3b50e0f62153" />
 
 <img width="1920" height="1080" alt="Screenshot (51)" src="https://github.com/user-attachments/assets/a6ead027-ef07-4817-96b0-0f8c06053d3d" />
+
+<img width="1920" height="1080" alt="Screenshot (52)" src="https://github.com/user-attachments/assets/c037cde2-848e-4ecf-9af0-3b50e0f62153" />
+
+
 
 
 
