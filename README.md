@@ -8,6 +8,9 @@
 **Problem Statement:**
 
 Create a Django web application to manage book details. The application should allow users to add, view, update, and delete book records.
+
+
+
 <img width="1920" height="1080" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/d19010d9-b34d-4b7d-adde-106f5c0e3c09" />
 
 <img width="1920" height="1080" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/5b96633d-ee0a-4d70-9b36-8abdb6ae8f81" />
@@ -27,7 +30,7 @@ Create a Django web application to manage book details. The application should a
 
 <img width="1920" height="1080" alt="Screenshot (51)" src="https://github.com/user-attachments/assets/a6ead027-ef07-4817-96b0-0f8c06053d3d" />
 
-<img width="1920" height="1080" alt="Screenshot (52)" src="https://github.com/user-attachments/assets/74d3e9b4-6bbb-4fec-b066-026331cc7c19" />
+
 
 
 
