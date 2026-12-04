@@ -1,3 +1,5 @@
+name:Kamalesh SR
+reg no:26009583
 # CRUD-Book-Management-System
 # Exercise: Django MVT – CRUD Operations
 
